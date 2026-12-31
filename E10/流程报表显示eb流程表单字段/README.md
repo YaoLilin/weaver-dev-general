@@ -28,7 +28,7 @@
 ## 资源
 
 ecode 应用：
-![](files/EB流程报表字段展示%20(4).zip)
+[EB流程报表字段展示%20(4).zip](files/EB流程报表字段展示%20(4).zip)
 
 后端 jar包：
 ![](files/secondev-liuzhou-common-1.0.0.jar)
